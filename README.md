@@ -75,7 +75,7 @@ admin：全部权限
 默认限速：普通 300 次/分钟/IP，登录 10 次/5 分钟/IP。
 最后一个管理员不能删除或降级。
 第三版终端
-/v3/ 基于 MIT 许可的 RhineLabUI 源码改造。
+/v3/ 基于 MIT 许可的 RhineLabUI 源码改造。仓库：https://github.com/LBEILC/RhineLabUI。
 保留启动序列、三维档案阵列、搜索、详情结构。
 数据源换成真实 EFMD 媒体。
 详情内可看图、听歌、看 LRC。

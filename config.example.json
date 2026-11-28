@@ -1,0 +1,10 @@
+{
+  "library": "library",
+  "port": 8787,
+  "name": "EFMD ARCHIVE",
+  "publicUrl": "https://efmd.example.com",
+  "tls": {
+    "cert": "certs/fullchain.pem",
+    "key": "certs/privkey.pem"
+  }
+}

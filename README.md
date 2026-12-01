@@ -1,4 +1,4 @@
-# Endfield-Material-Design-style-Local-Archive
+# Endfield Framework Media Design
 注意，本项目为vibe coding产物，ai量极高，谨慎使用
 EFMD Local Archive 是一个面向个人和家庭内网的自托管图像、音乐与文件库：它把普通文件夹变成分类，把本地媒体变成可浏览、可播放、可上传下载的私人档案馆，并提供安卓客户端、安卓 Server APK、局域网发现、HTTPS、登录权限和多语言界面。
 
